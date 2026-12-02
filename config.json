@@ -32,12 +32,72 @@
       "version": 1
     },
     {
+      "id": "ar-pack-05",
+      "title": "كلمات أطول",
+      "url": "packs/ar-pack-05.v1.json",
+      "sha256": "47a1378d29006fa529c8279d8c9020a3ee898ff952d2e888733a615393899122",
+      "minBuild": 1,
+      "order": 5,
+      "lang": "ar",
+      "version": 1
+    },
+    {
+      "id": "en-pack-05",
+      "title": "Longer Words",
+      "url": "packs/en-pack-05.v1.json",
+      "sha256": "70176007fe55d94de494dcb9358ff78a6221a6b5eb7f589820ef269f1e491952",
+      "minBuild": 1,
+      "order": 5,
+      "lang": "en",
+      "version": 1
+    },
+    {
       "id": "pack-05",
       "title": "واژه‌گردون ۵",
       "url": "packs/pack-05.v1.json",
       "sha256": "9eb8c9e32ca0eb730fe2f98725d6f332d66584c80d2171c5b572b7d517de457b",
       "minBuild": 1,
       "order": 5,
+      "lang": "fa",
+      "version": 1
+    },
+    {
+      "id": "en-pack-06",
+      "title": "Grand Grids",
+      "url": "packs/en-pack-06.v1.json",
+      "sha256": "037d8496a44ba56ca90dc1c45c83a04aa2ef46bb9ef1c3328e29791ac46bd056",
+      "minBuild": 1,
+      "order": 6,
+      "lang": "en",
+      "version": 1
+    },
+    {
+      "id": "pack-06",
+      "title": "گام ششم",
+      "url": "packs/pack-06.v1.json",
+      "sha256": "16f6e5963479137e140ad99ddef49d512de2cb35a68af004ede4a68a2f016beb",
+      "minBuild": 1,
+      "order": 6,
+      "lang": "fa",
+      "version": 1
+    },
+    {
+      "id": "en-pack-07",
+      "title": "Word Masters",
+      "url": "packs/en-pack-07.v1.json",
+      "sha256": "2dcbee9316a8080f10579eefb6592c5d887c6f41632e1a8074a770490218b622",
+      "minBuild": 1,
+      "order": 7,
+      "lang": "en",
+      "version": 1
+    },
+    {
+      "id": "pack-07",
+      "title": "گام هفتم",
+      "url": "packs/pack-07.v1.json",
+      "sha256": "af798df1e4598fd1e909b1951fbd1fff024ebebdb04bff5f18a9d4171df1d31d",
+      "minBuild": 1,
+      "order": 7,
       "lang": "fa",
       "version": 1
     }

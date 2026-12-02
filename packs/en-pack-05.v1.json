@@ -1,0 +1,556 @@
+{
+  "schema": 1,
+  "id": "en-pack-05",
+  "version": 1,
+  "lang": "en",
+  "title": "Longer Words",
+  "order": 5,
+  "unlock": {"type": "progress", "percent": 60},
+  "levels": [
+    {
+      "id": "en-p05-c001", "type": "crossword", "difficulty": 3, "rows": 11, "cols": 12,
+      "entries": [
+        {"id": "e1", "dir": "across", "r": 0, "c": 1, "answer": "ball", "clue": "Round toy"},
+        {"id": "e2", "dir": "down", "r": 0, "c": 1, "answer": "bird", "clue": "Feathered flyer", "clueAt": [0, 0]},
+        {"id": "e3", "dir": "down", "r": 1, "c": 5, "answer": "duck", "clue": "Quacking bird"},
+        {"id": "e4", "dir": "down", "r": 1, "c": 9, "answer": "palace", "clue": "Royal home"},
+        {"id": "e5", "dir": "across", "r": 2, "c": 0, "answer": "draw", "clue": "Make a sketch", "clueAt": [1, 0]},
+        {"id": "e6", "dir": "down", "r": 2, "c": 3, "answer": "whale", "clue": "Huge sea mammal"},
+        {"id": "e7", "dir": "across", "r": 2, "c": 7, "answer": "bean", "clue": "Seed in a pod"},
+        {"id": "e8", "dir": "down", "r": 2, "c": 7, "answer": "bath", "clue": "Tub"},
+        {"id": "e9", "dir": "across", "r": 4, "c": 2, "answer": "market", "clue": "Place to shop"},
+        {"id": "e10", "dir": "across", "r": 5, "c": 9, "answer": "cow", "clue": "Dairy animal"},
+        {"id": "e11", "dir": "down", "r": 5, "c": 11, "answer": "winter", "clue": "Coldest season"},
+        {"id": "e12", "dir": "across", "r": 6, "c": 0, "answer": "sheep", "clue": "Woolly animal", "clueAt": [5, 0]},
+        {"id": "e13", "dir": "down", "r": 6, "c": 0, "answer": "shop", "clue": "Store"},
+        {"id": "e14", "dir": "down", "r": 7, "c": 5, "answer": "lime", "clue": "Small green citrus"},
+        {"id": "e15", "dir": "down", "r": 7, "c": 7, "answer": "boat", "clue": "Small vessel"},
+        {"id": "e16", "dir": "across", "r": 8, "c": 4, "answer": "pilot", "clue": "Plane flier"},
+        {"id": "e17", "dir": "across", "r": 10, "c": 1, "answer": "judge", "clue": "Court official"},
+        {"id": "e18", "dir": "across", "r": 10, "c": 7, "answer": "tower", "clue": "Tall building"}
+      ],
+      "decoys": ["c", "i"]
+    },
+    {
+      "id": "en-p05-a001", "type": "anagram", "difficulty": 3, "letters": ["a", "s", "e", "d", "l", "a"], "words": ["deal", "lads", "lead", "sale", "seal", "sled", "salad"], "bonusWords": ["sad", "sea", "lad", "led"]
+    },
+    {
+      "id": "en-p05-c002", "type": "crossword", "difficulty": 3, "rows": 11, "cols": 12,
+      "entries": [
+        {"id": "e1", "dir": "down", "r": 0, "c": 3, "answer": "purple", "clue": "Color of plums", "clueAt": [0, 2]},
+        {"id": "e2", "dir": "down", "r": 0, "c": 11, "answer": "planet", "clue": "Mars, for one", "clueAt": [0, 10]},
+        {"id": "e3", "dir": "across", "r": 1, "c": 2, "answer": "juice", "clue": "Fruit drink"},
+        {"id": "e4", "dir": "down", "r": 1, "c": 5, "answer": "cook", "clue": "Make a meal"},
+        {"id": "e5", "dir": "across", "r": 2, "c": 7, "answer": "pasta", "clue": "Italian noodles"},
+        {"id": "e6", "dir": "down", "r": 2, "c": 7, "answer": "potato", "clue": "Spud"},
+        {"id": "e7", "dir": "down", "r": 2, "c": 9, "answer": "star", "clue": "Twinkler at night"},
+        {"id": "e8", "dir": "across", "r": 5, "c": 0, "answer": "towel", "clue": "Drying cloth", "clueAt": [4, 0]},
+        {"id": "e9", "dir": "down", "r": 5, "c": 2, "answer": "wallet", "clue": "Money holder"},
+        {"id": "e10", "dir": "across", "r": 5, "c": 6, "answer": "parrot", "clue": "Talking bird"},
+        {"id": "e11", "dir": "down", "r": 6, "c": 5, "answer": "queen", "clue": "Female ruler"},
+        {"id": "e12", "dir": "across", "r": 7, "c": 4, "answer": "tutor", "clue": "Private teacher"},
+        {"id": "e13", "dir": "down", "r": 7, "c": 8, "answer": "read", "clue": "Look at words"},
+        {"id": "e14", "dir": "across", "r": 8, "c": 8, "answer": "east", "clue": "Sunrise direction"},
+        {"id": "e15", "dir": "across", "r": 10, "c": 0, "answer": "autumn", "clue": "Season of falling leaves", "clueAt": [9, 0]},
+        {"id": "e16", "dir": "across", "r": 10, "c": 8, "answer": "date", "clue": "Sweet palm fruit"}
+      ],
+      "decoys": ["e", "s"]
+    },
+    {
+      "id": "en-p05-a002", "type": "anagram", "difficulty": 3, "letters": ["l", "t", "i", "p", "o", "s"], "words": ["list", "lost", "lots", "plot", "post", "pots", "pilot"], "bonusWords": ["slop", "slot", "spit", "spot", "stop", "tips", "tops", "lip", "pot", "sit", "its", "lit", "lot", "oil", "opt", "pit", "tip", "top"]
+    },
+    {
+      "id": "en-p05-c003", "type": "crossword", "difficulty": 3, "rows": 11, "cols": 12,
+      "entries": [
+        {"id": "e1", "dir": "down", "r": 0, "c": 1, "answer": "drum", "clue": "Beat instrument", "clueAt": [0, 0]},
+        {"id": "e2", "dir": "down", "r": 0, "c": 7, "answer": "long", "clue": "Not short", "clueAt": [0, 6]},
+        {"id": "e3", "dir": "across", "r": 0, "c": 9, "answer": "pea", "clue": "Little green seed"},
+        {"id": "e4", "dir": "down", "r": 0, "c": 9, "answer": "pen", "clue": "Ink writer", "clueAt": [0, 8]},
+        {"id": "e5", "dir": "across", "r": 1, "c": 1, "answer": "rent", "clue": "Monthly flat payment"},
+        {"id": "e6", "dir": "down", "r": 1, "c": 4, "answer": "tower", "clue": "Tall building"},
+        {"id": "e7", "dir": "across", "r": 1, "c": 6, "answer": "love", "clue": "Deep affection"},
+        {"id": "e8", "dir": "across", "r": 2, "c": 9, "answer": "nap", "clue": "Short sleep"},
+        {"id": "e9", "dir": "down", "r": 2, "c": 11, "answer": "price", "clue": "Cost"},
+        {"id": "e10", "dir": "across", "r": 3, "c": 4, "answer": "wing", "clue": "Flying limb"},
+        {"id": "e11", "dir": "down", "r": 4, "c": 9, "answer": "lake", "clue": "Inland water"},
+        {"id": "e12", "dir": "across", "r": 5, "c": 0, "answer": "actor", "clue": "Film performer", "clueAt": [4, 0]},
+        {"id": "e13", "dir": "down", "r": 5, "c": 2, "answer": "tomato", "clue": "Red salad fruit"},
+        {"id": "e14", "dir": "down", "r": 5, "c": 7, "answer": "judge", "clue": "Court official"},
+        {"id": "e15", "dir": "down", "r": 6, "c": 5, "answer": "plane", "clue": "Flying vehicle"},
+        {"id": "e16", "dir": "across", "r": 7, "c": 5, "answer": "ladder", "clue": "Climbing aid"},
+        {"id": "e17", "dir": "down", "r": 7, "c": 10, "answer": "root", "clue": "Plant's anchor"},
+        {"id": "e18", "dir": "across", "r": 9, "c": 2, "answer": "thunder", "clue": "Sound after lightning"}
+      ],
+      "decoys": ["a", "d"]
+    },
+    {
+      "id": "en-p05-a003", "type": "anagram", "difficulty": 3, "letters": ["h", "o", "r", "e", "s", "u"], "words": ["hose", "ores", "sore", "sure", "user", "horse", "house"], "bonusWords": ["hour", "rose", "shoe", "hoe", "ore", "roe", "she", "use"]
+    },
+    {
+      "id": "en-p05-c004", "type": "crossword", "difficulty": 3, "rows": 11, "cols": 12,
+      "entries": [
+        {"id": "e1", "dir": "down", "r": 0, "c": 1, "answer": "winter", "clue": "Coldest season", "clueAt": [0, 0]},
+        {"id": "e2", "dir": "across", "r": 0, "c": 3, "answer": "ocean", "clue": "Huge body of water"},
+        {"id": "e3", "dir": "down", "r": 0, "c": 3, "answer": "old", "clue": "Not new", "clueAt": [0, 2]},
+        {"id": "e4", "dir": "down", "r": 1, "c": 10, "answer": "salad", "clue": "Leafy dish"},
+        {"id": "e5", "dir": "across", "r": 2, "c": 3, "answer": "desert", "clue": "Dry sandy land"},
+        {"id": "e6", "dir": "down", "r": 2, "c": 5, "answer": "spring", "clue": "Season of blossoms"},
+        {"id": "e7", "dir": "across", "r": 4, "c": 0, "answer": "letter", "clue": "Mail item", "clueAt": [3, 0]},
+        {"id": "e8", "dir": "down", "r": 4, "c": 8, "answer": "parrot", "clue": "Talking bird"},
+        {"id": "e9", "dir": "across", "r": 5, "c": 5, "answer": "island", "clue": "Land in the sea"},
+        {"id": "e10", "dir": "down", "r": 6, "c": 11, "answer": "day", "clue": "Sunrise to sunset"},
+        {"id": "e11", "dir": "across", "r": 7, "c": 1, "answer": "orange", "clue": "Citrus fruit"},
+        {"id": "e12", "dir": "down", "r": 7, "c": 4, "answer": "noon", "clue": "Midday"},
+        {"id": "e13", "dir": "across", "r": 8, "c": 7, "answer": "honey", "clue": "Bee-made syrup"},
+        {"id": "e14", "dir": "across", "r": 9, "c": 0, "answer": "carrot", "clue": "Orange root vegetable", "clueAt": [8, 0]}
+      ],
+      "decoys": ["o", "l"]
+    },
+    {
+      "id": "en-p05-a004", "type": "anagram", "difficulty": 3, "letters": ["s", "s", "e", "a", "d", "r"], "words": ["are", "dare", "dear", "ears", "eras", "read", "dress"], "bonusWords": ["ear", "red", "sad", "sea", "era"]
+    },
+    {
+      "id": "en-p05-c005", "type": "crossword", "difficulty": 3, "rows": 11, "cols": 12,
+      "entries": [
+        {"id": "e1", "dir": "across", "r": 0, "c": 3, "answer": "foot", "clue": "Part in a shoe"},
+        {"id": "e2", "dir": "down", "r": 0, "c": 3, "answer": "fork", "clue": "Pronged utensil", "clueAt": [0, 2]},
+        {"id": "e3", "dir": "down", "r": 0, "c": 6, "answer": "tea", "clue": "Brewed leafy drink", "clueAt": [0, 7]},
+        {"id": "e4", "dir": "down", "r": 0, "c": 8, "answer": "cabin", "clue": "Small wooden house", "clueAt": [0, 9]},
+        {"id": "e5", "dir": "down", "r": 2, "c": 1, "answer": "ticket", "clue": "Pass for a show"},
+        {"id": "e6", "dir": "across", "r": 2, "c": 5, "answer": "harbor", "clue": "Port for ships"},
+        {"id": "e7", "dir": "down", "r": 2, "c": 5, "answer": "hot", "clue": "Very warm"},
+        {"id": "e8", "dir": "across", "r": 3, "c": 0, "answer": "milk", "clue": "White drink for cereal", "clueAt": [2, 0]},
+        {"id": "e9", "dir": "down", "r": 5, "c": 4, "answer": "valley", "clue": "Low land between hills"},
+        {"id": "e10", "dir": "down", "r": 5, "c": 7, "answer": "wet", "clue": "Not dry"},
+        {"id": "e11", "dir": "across", "r": 5, "c": 9, "answer": "fig", "clue": "Soft seedy fruit"},
+        {"id": "e12", "dir": "down", "r": 5, "c": 9, "answer": "forest", "clue": "Many trees"},
+        {"id": "e13", "dir": "down", "r": 5, "c": 11, "answer": "garden", "clue": "Flower plot"},
+        {"id": "e14", "dir": "across", "r": 6, "c": 0, "answer": "zebra", "clue": "Striped horse", "clueAt": [5, 0]},
+        {"id": "e15", "dir": "across", "r": 7, "c": 4, "answer": "letter", "clue": "Mail item"},
+        {"id": "e16", "dir": "across", "r": 9, "c": 0, "answer": "hammer", "clue": "Nail driver", "clueAt": [8, 0]},
+        {"id": "e17", "dir": "across", "r": 10, "c": 6, "answer": "west", "clue": "Sunset direction"}
+      ],
+      "decoys": ["c", "r"]
+    },
+    {
+      "id": "en-p05-a005", "type": "anagram", "difficulty": 3, "letters": ["t", "a", "e", "m", "c", "o"], "words": ["came", "coat", "mace", "meat", "taco", "team", "comet"], "bonusWords": ["cat", "eat", "oat", "tea", "toe", "act", "ate", "cam", "cot"]
+    },
+    {
+      "id": "en-p05-c006", "type": "crossword", "difficulty": 3, "rows": 11, "cols": 12,
+      "entries": [
+        {"id": "e1", "dir": "across", "r": 0, "c": 1, "answer": "shoe", "clue": "Foot wear"},
+        {"id": "e2", "dir": "down", "r": 0, "c": 1, "answer": "swim", "clue": "Move through water", "clueAt": [0, 0]},
+        {"id": "e3", "dir": "down", "r": 1, "c": 5, "answer": "soup", "clue": "Hot dish in a bowl"},
+        {"id": "e4", "dir": "across", "r": 1, "c": 7, "answer": "neck", "clue": "Head support"},
+        {"id": "e5", "dir": "down", "r": 1, "c": 9, "answer": "castle", "clue": "Fortified palace"},
+        {"id": "e6", "dir": "across", "r": 2, "c": 4, "answer": "dot", "clue": "Small spot"},
+        {"id": "e7", "dir": "across", "r": 3, "c": 1, "answer": "mom", "clue": "Mother, informally"},
+        {"id": "e8", "dir": "down", "r": 3, "c": 3, "answer": "man", "clue": "Adult male"},
+        {"id": "e9", "dir": "down", "r": 3, "c": 7, "answer": "seed", "clue": "Plant starter"},
+        {"id": "e10", "dir": "across", "r": 3, "c": 9, "answer": "sit", "clue": "Take a seat"},
+        {"id": "e11", "dir": "down", "r": 3, "c": 11, "answer": "town", "clue": "Small city"},
+        {"id": "e12", "dir": "across", "r": 4, "c": 3, "answer": "apple", "clue": "Red or green fruit"},
+        {"id": "e13", "dir": "down", "r": 6, "c": 1, "answer": "mouse", "clue": "Small squeaky rodent"},
+        {"id": "e14", "dir": "across", "r": 6, "c": 4, "answer": "bridge", "clue": "River crossing"},
+        {"id": "e15", "dir": "down", "r": 6, "c": 5, "answer": "room", "clue": "Space in a house"},
+        {"id": "e16", "dir": "down", "r": 6, "c": 8, "answer": "goat", "clue": "Bearded farm animal"},
+        {"id": "e17", "dir": "across", "r": 7, "c": 0, "answer": "wolf", "clue": "Howling pack hunter", "clueAt": [6, 0]},
+        {"id": "e18", "dir": "down", "r": 7, "c": 3, "answer": "frog", "clue": "Pond hopper"},
+        {"id": "e19", "dir": "across", "r": 8, "c": 7, "answer": "hat", "clue": "Head wear"},
+        {"id": "e20", "dir": "across", "r": 9, "c": 1, "answer": "storm", "clue": "Wild weather"}
+      ],
+      "decoys": ["c", "e"]
+    },
+    {
+      "id": "en-p05-a006", "type": "anagram", "difficulty": 3, "letters": ["w", "e", "s", "o", "l", "t"], "words": ["lose", "lost", "lots", "slot", "slow", "sole", "towel"], "bonusWords": ["toes", "west", "owl", "toe", "wet", "lot", "set"]
+    },
+    {
+      "id": "en-p05-c007", "type": "crossword", "difficulty": 3, "rows": 11, "cols": 12,
+      "entries": [
+        {"id": "e1", "dir": "across", "r": 0, "c": 2, "answer": "banana", "clue": "Yellow curved fruit"},
+        {"id": "e2", "dir": "down", "r": 0, "c": 2, "answer": "butter", "clue": "Spread on toast", "clueAt": [0, 1]},
+        {"id": "e3", "dir": "down", "r": 1, "c": 8, "answer": "harbor", "clue": "Port for ships"},
+        {"id": "e4", "dir": "down", "r": 1, "c": 10, "answer": "city", "clue": "Large town"},
+        {"id": "e5", "dir": "down", "r": 2, "c": 5, "answer": "wall", "clue": "Side of a room"},
+        {"id": "e6", "dir": "across", "r": 3, "c": 4, "answer": "baker", "clue": "Bread maker"},
+        {"id": "e7", "dir": "across", "r": 4, "c": 8, "answer": "boy", "clue": "Young male"},
+        {"id": "e8", "dir": "across", "r": 5, "c": 0, "answer": "parcel", "clue": "Package", "clueAt": [4, 0]},
+        {"id": "e9", "dir": "down", "r": 5, "c": 0, "answer": "potato", "clue": "Spud"},
+        {"id": "e10", "dir": "down", "r": 5, "c": 3, "answer": "copper", "clue": "Reddish metal"},
+        {"id": "e11", "dir": "down", "r": 5, "c": 11, "answer": "heart", "clue": "Blood pump"},
+        {"id": "e12", "dir": "across", "r": 6, "c": 6, "answer": "turtle", "clue": "Shelled reptile"},
+        {"id": "e13", "dir": "across", "r": 8, "c": 7, "answer": "actor", "clue": "Film performer"},
+        {"id": "e14", "dir": "across", "r": 10, "c": 2, "answer": "art", "clue": "Painting, for one"}
+      ],
+      "decoys": ["e", "c"]
+    },
+    {
+      "id": "en-p05-a007", "type": "anagram", "difficulty": 3, "letters": ["p", "e", "r", "p", "t", "a"], "words": ["ape", "pare", "pear", "rate", "reap", "tear", "paper"], "bonusWords": ["art", "ear", "eat", "pea", "rat", "tea", "apt", "are", "ate", "era", "pat", "tap", "tar"]
+    },
+    {
+      "id": "en-p05-c008", "type": "crossword", "difficulty": 3, "rows": 11, "cols": 12,
+      "entries": [
+        {"id": "e1", "dir": "down", "r": 0, "c": 3, "answer": "red", "clue": "Color of blood", "clueAt": [0, 2]},
+        {"id": "e2", "dir": "down", "r": 1, "c": 5, "answer": "hope", "clue": "Wish for the best"},
+        {"id": "e3", "dir": "down", "r": 1, "c": 8, "answer": "dog", "clue": "Barking house pet"},
+        {"id": "e4", "dir": "across", "r": 2, "c": 1, "answer": "dad", "clue": "Father, informally"},
+        {"id": "e5", "dir": "down", "r": 2, "c": 2, "answer": "anchor", "clue": "Ship's weight"},
+        {"id": "e6", "dir": "across", "r": 2, "c": 7, "answer": "soap", "clue": "Washing bar"},
+        {"id": "e7", "dir": "down", "r": 2, "c": 10, "answer": "palace", "clue": "Royal home"},
+        {"id": "e8", "dir": "across", "r": 4, "c": 2, "answer": "cheese", "clue": "Dairy block"},
+        {"id": "e9", "dir": "down", "r": 4, "c": 6, "answer": "storm", "clue": "Wild weather"},
+        {"id": "e10", "dir": "across", "r": 5, "c": 9, "answer": "jam", "clue": "Fruit spread"},
+        {"id": "e11", "dir": "across", "r": 6, "c": 0, "answer": "spoon", "clue": "Soup utensil", "clueAt": [5, 0]},
+        {"id": "e12", "dir": "down", "r": 6, "c": 0, "answer": "swan", "clue": "Graceful white bird"},
+        {"id": "e13", "dir": "across", "r": 7, "c": 5, "answer": "bridge", "clue": "River crossing"},
+        {"id": "e14", "dir": "down", "r": 7, "c": 9, "answer": "gift", "clue": "Present"},
+        {"id": "e15", "dir": "across", "r": 9, "c": 0, "answer": "note", "clue": "Short message", "clueAt": [10, 0]},
+        {"id": "e16", "dir": "across", "r": 9, "c": 9, "answer": "fun", "clue": "Enjoyment"},
+        {"id": "e17", "dir": "across", "r": 10, "c": 4, "answer": "basket", "clue": "Woven carrier"}
+      ],
+      "decoys": ["a", "n"]
+    },
+    {
+      "id": "en-p05-a008", "type": "anagram", "difficulty": 3, "letters": ["m", "t", "a", "c", "l", "e"], "words": ["calm", "came", "clam", "lace", "late", "mace", "camel"], "bonusWords": ["meat", "melt", "tale", "team", "cat", "eat", "tea", "act", "ate", "cam"]
+    },
+    {
+      "id": "en-p05-c009", "type": "crossword", "difficulty": 3, "rows": 12, "cols": 12,
+      "entries": [
+        {"id": "e1", "dir": "across", "r": 0, "c": 1, "answer": "plum", "clue": "Purple stone fruit"},
+        {"id": "e2", "dir": "down", "r": 0, "c": 1, "answer": "pizza", "clue": "Cheesy pie from Naples", "clueAt": [0, 0]},
+        {"id": "e3", "dir": "across", "r": 1, "c": 6, "answer": "cow", "clue": "Dairy animal"},
+        {"id": "e4", "dir": "down", "r": 1, "c": 6, "answer": "camel", "clue": "Desert animal"},
+        {"id": "e5", "dir": "down", "r": 1, "c": 8, "answer": "wallet", "clue": "Money holder"},
+        {"id": "e6", "dir": "down", "r": 1, "c": 11, "answer": "man", "clue": "Adult male"},
+        {"id": "e7", "dir": "down", "r": 3, "c": 3, "answer": "pillow", "clue": "Bed cushion"},
+        {"id": "e8", "dir": "across", "r": 3, "c": 8, "answer": "lion", "clue": "King of beasts"},
+        {"id": "e9", "dir": "down", "r": 3, "c": 10, "answer": "open", "clue": "Not closed"},
+        {"id": "e10", "dir": "across", "r": 4, "c": 0, "answer": "cabin", "clue": "Small wooden house", "clueAt": [3, 0]},
+        {"id": "e11", "dir": "down", "r": 4, "c": 0, "answer": "candle", "clue": "Wax light"},
+        {"id": "e12", "dir": "across", "r": 5, "c": 5, "answer": "blue", "clue": "Color of the sky"},
+        {"id": "e13", "dir": "down", "r": 5, "c": 5, "answer": "blanket", "clue": "Warm bed cover"},
+        {"id": "e14", "dir": "across", "r": 7, "c": 2, "answer": "tomato", "clue": "Red salad fruit"},
+        {"id": "e15", "dir": "down", "r": 7, "c": 7, "answer": "onion", "clue": "Bulb that makes you cry"},
+        {"id": "e16", "dir": "across", "r": 9, "c": 5, "answer": "knife", "clue": "Cutting utensil"},
+        {"id": "e17", "dir": "across", "r": 10, "c": 1, "answer": "nurse", "clue": "Hospital helper"},
+        {"id": "e18", "dir": "across", "r": 11, "c": 5, "answer": "tunnel", "clue": "Underground passage"}
+      ],
+      "decoys": ["i", "m"]
+    },
+    {
+      "id": "en-p05-a009", "type": "anagram", "difficulty": 3, "letters": ["i", "r", "a", "e", "n", "t"], "words": ["rain", "rate", "rent", "rite", "tear", "tire", "train"], "bonusWords": ["ant", "art", "ear", "eat", "rat", "tea", "air", "are", "ate", "era", "net", "tan", "tar", "ten", "tie", "tin"]
+    },
+    {
+      "id": "en-p05-c010", "type": "crossword", "difficulty": 3, "rows": 12, "cols": 12,
+      "entries": [
+        {"id": "e1", "dir": "down", "r": 0, "c": 7, "answer": "happy", "clue": "Glad", "clueAt": [0, 6]},
+        {"id": "e2", "dir": "across", "r": 1, "c": 3, "answer": "pizza", "clue": "Cheesy pie from Naples"},
+        {"id": "e3", "dir": "across", "r": 1, "c": 9, "answer": "sky", "clue": "Blue above us"},
+        {"id": "e4", "dir": "down", "r": 1, "c": 9, "answer": "step", "clue": "Stair"},
+        {"id": "e5", "dir": "down", "r": 3, "c": 3, "answer": "whale", "clue": "Huge sea mammal"},
+        {"id": "e6", "dir": "across", "r": 3, "c": 7, "answer": "poem", "clue": "Verse"},
+        {"id": "e7", "dir": "across", "r": 4, "c": 2, "answer": "cherry", "clue": "Small red fruit"},
+        {"id": "e8", "dir": "down", "r": 4, "c": 5, "answer": "rabbit", "clue": "Long-eared animal"},
+        {"id": "e9", "dir": "down", "r": 5, "c": 1, "answer": "bee", "clue": "Honey maker"},
+        {"id": "e10", "dir": "across", "r": 6, "c": 0, "answer": "bell", "clue": "Ringing thing", "clueAt": [5, 0]},
+        {"id": "e11", "dir": "across", "r": 6, "c": 5, "answer": "bank", "clue": "Money place"},
+        {"id": "e12", "dir": "down", "r": 6, "c": 7, "answer": "name", "clue": "What you are called"},
+        {"id": "e13", "dir": "down", "r": 7, "c": 11, "answer": "ocean", "clue": "Huge body of water"},
+        {"id": "e14", "dir": "across", "r": 8, "c": 7, "answer": "music", "clue": "Art of sounds"},
+        {"id": "e15", "dir": "down", "r": 8, "c": 9, "answer": "sock", "clue": "Foot covering"},
+        {"id": "e16", "dir": "across", "r": 9, "c": 2, "answer": "left", "clue": "Not right"},
+        {"id": "e17", "dir": "down", "r": 9, "c": 3, "answer": "eat", "clue": "Have a meal"},
+        {"id": "e18", "dir": "across", "r": 11, "c": 1, "answer": "path", "clue": "Narrow way"},
+        {"id": "e19", "dir": "across", "r": 11, "c": 6, "answer": "week", "clue": "Seven days"}
+      ],
+      "decoys": ["s", "r"]
+    },
+    {
+      "id": "en-p05-a010", "type": "anagram", "difficulty": 3, "letters": ["s", "d", "t", "r", "e", "e"], "words": ["rest", "seed", "reset", "steer", "terse", "trees", "desert"], "bonusWords": ["deer", "tree", "red", "see", "set", "tee"]
+    },
+    {
+      "id": "en-p05-c011", "type": "crossword", "difficulty": 3, "rows": 12, "cols": 12,
+      "entries": [
+        {"id": "e1", "dir": "down", "r": 0, "c": 5, "answer": "parcel", "clue": "Package", "clueAt": [0, 4]},
+        {"id": "e2", "dir": "down", "r": 0, "c": 8, "answer": "sale", "clue": "Discount event", "clueAt": [0, 7]},
+        {"id": "e3", "dir": "across", "r": 1, "c": 1, "answer": "pasta", "clue": "Italian noodles"},
+        {"id": "e4", "dir": "down", "r": 1, "c": 1, "answer": "planet", "clue": "Mars, for one"},
+        {"id": "e5", "dir": "across", "r": 1, "c": 7, "answer": "cash", "clue": "Paper money"},
+        {"id": "e6", "dir": "across", "r": 3, "c": 5, "answer": "cheese", "clue": "Dairy block"},
+        {"id": "e7", "dir": "down", "r": 3, "c": 9, "answer": "shark", "clue": "Toothy fish"},
+        {"id": "e8", "dir": "across", "r": 4, "c": 0, "answer": "snow", "clue": "Winter flakes", "clueAt": [3, 0]},
+        {"id": "e9", "dir": "across", "r": 5, "c": 8, "answer": "sad", "clue": "Unhappy"},
+        {"id": "e10", "dir": "across", "r": 6, "c": 1, "answer": "toy", "clue": "Child's plaything"},
+        {"id": "e11", "dir": "down", "r": 6, "c": 7, "answer": "cold", "clue": "Not hot"},
+        {"id": "e12", "dir": "down", "r": 7, "c": 4, "answer": "owl", "clue": "Night bird that hoots"},
+        {"id": "e13", "dir": "across", "r": 7, "c": 6, "answer": "donkey", "clue": "Braying animal"},
+        {"id": "e14", "dir": "down", "r": 7, "c": 11, "answer": "year", "clue": "Twelve months"},
+        {"id": "e15", "dir": "across", "r": 8, "c": 0, "answer": "bus", "clue": "Big passenger vehicle", "clueAt": [7, 0]},
+        {"id": "e16", "dir": "down", "r": 8, "c": 2, "answer": "sing", "clue": "Use your voice musically"},
+        {"id": "e17", "dir": "across", "r": 9, "c": 2, "answer": "island", "clue": "Land in the sea"},
+        {"id": "e18", "dir": "across", "r": 11, "c": 2, "answer": "garden", "clue": "Flower plot"}
+      ],
+      "decoys": ["r", "e"]
+    },
+    {
+      "id": "en-p05-a011", "type": "anagram", "difficulty": 3, "letters": ["n", "t", "l", "m", "e", "o"], "words": ["lent", "melt", "mole", "note", "tone", "lemon", "melon"], "bonusWords": ["toe", "lot", "men", "net", "one", "ten"]
+    },
+    {
+      "id": "en-p05-c012", "type": "crossword", "difficulty": 3, "rows": 12, "cols": 12,
+      "entries": [
+        {"id": "e1", "dir": "across", "r": 1, "c": 2, "answer": "cereal", "clue": "Breakfast grains"},
+        {"id": "e2", "dir": "down", "r": 1, "c": 7, "answer": "leg", "clue": "Lower limb"},
+        {"id": "e3", "dir": "across", "r": 1, "c": 9, "answer": "mom", "clue": "Mother, informally"},
+        {"id": "e4", "dir": "down", "r": 1, "c": 11, "answer": "market", "clue": "Place to shop"},
+        {"id": "e5", "dir": "across", "r": 3, "c": 0, "answer": "lock", "clue": "Door fastener", "clueAt": [2, 0]},
+        {"id": "e6", "dir": "down", "r": 3, "c": 2, "answer": "castle", "clue": "Fortified palace"},
+        {"id": "e7", "dir": "across", "r": 3, "c": 5, "answer": "egg", "clue": "Hen's product"},
+        {"id": "e8", "dir": "down", "r": 3, "c": 5, "answer": "earth", "clue": "Our planet"},
+        {"id": "e9", "dir": "down", "r": 4, "c": 8, "answer": "mirror", "clue": "Shows your reflection"},
+        {"id": "e10", "dir": "across", "r": 5, "c": 2, "answer": "shirt", "clue": "Top with buttons"},
+        {"id": "e11", "dir": "across", "r": 6, "c": 8, "answer": "rest", "clue": "Relax"},
+        {"id": "e12", "dir": "down", "r": 6, "c": 10, "answer": "silver", "clue": "Shiny grey metal"},
+        {"id": "e13", "dir": "across", "r": 7, "c": 0, "answer": "film", "clue": "Movie", "clueAt": [6, 0]},
+        {"id": "e14", "dir": "down", "r": 7, "c": 0, "answer": "fish", "clue": "Gilled swimmer"},
+        {"id": "e15", "dir": "across", "r": 7, "c": 5, "answer": "hair", "clue": "Grows on the scalp"},
+        {"id": "e16", "dir": "down", "r": 7, "c": 6, "answer": "apple", "clue": "Red or green fruit"},
+        {"id": "e17", "dir": "across", "r": 9, "c": 4, "answer": "paper", "clue": "Writing sheet"},
+        {"id": "e18", "dir": "across", "r": 11, "c": 2, "answer": "ticket", "clue": "Pass for a show"}
+      ],
+      "decoys": ["i", "r"]
+    },
+    {
+      "id": "en-p05-a012", "type": "anagram", "difficulty": 3, "letters": ["e", "k", "a", "b", "t", "s"], "words": ["base", "bats", "best", "bets", "east", "beast", "basket"], "bonusWords": ["eats", "seat", "stab", "teas", "eat", "sea", "tea", "ate", "bat", "bet", "sat", "set", "tab"]
+    },
+    {
+      "id": "en-p05-c013", "type": "crossword", "difficulty": 3, "rows": 12, "cols": 12,
+      "entries": [
+        {"id": "e1", "dir": "down", "r": 0, "c": 6, "answer": "bag", "clue": "Carrier for things", "clueAt": [0, 5]},
+        {"id": "e2", "dir": "across", "r": 0, "c": 8, "answer": "sink", "clue": "Kitchen basin"},
+        {"id": "e3", "dir": "down", "r": 0, "c": 8, "answer": "sailor", "clue": "Seaman", "clueAt": [0, 7]},
+        {"id": "e4", "dir": "across", "r": 1, "c": 3, "answer": "banana", "clue": "Yellow curved fruit"},
+        {"id": "e5", "dir": "down", "r": 1, "c": 3, "answer": "baker", "clue": "Bread maker"},
+        {"id": "e6", "dir": "down", "r": 2, "c": 1, "answer": "town", "clue": "Small city"},
+        {"id": "e7", "dir": "down", "r": 2, "c": 10, "answer": "bike", "clue": "Two-wheeler"},
+        {"id": "e8", "dir": "across", "r": 3, "c": 0, "answer": "monkey", "clue": "Banana lover", "clueAt": [2, 0]},
+        {"id": "e9", "dir": "down", "r": 3, "c": 5, "answer": "yellow", "clue": "Color of a lemon"},
+        {"id": "e10", "dir": "across", "r": 4, "c": 7, "answer": "fork", "clue": "Pronged utensil"},
+        {"id": "e11", "dir": "down", "r": 6, "c": 7, "answer": "team", "clue": "Group of players"},
+        {"id": "e12", "dir": "down", "r": 7, "c": 1, "answer": "line", "clue": "Straight mark"},
+        {"id": "e13", "dir": "across", "r": 7, "c": 5, "answer": "open", "clue": "Not closed"},
+        {"id": "e14", "dir": "down", "r": 7, "c": 10, "answer": "gold", "clue": "Precious yellow metal"},
+        {"id": "e15", "dir": "across", "r": 8, "c": 0, "answer": "pillow", "clue": "Bed cushion", "clueAt": [7, 0]},
+        {"id": "e16", "dir": "down", "r": 8, "c": 3, "answer": "lion", "clue": "King of beasts"},
+        {"id": "e17", "dir": "across", "r": 9, "c": 6, "answer": "small", "clue": "Little"},
+        {"id": "e18", "dir": "down", "r": 9, "c": 6, "answer": "sad", "clue": "Unhappy"},
+        {"id": "e19", "dir": "across", "r": 11, "c": 3, "answer": "needle", "clue": "Sewing tool"}
+      ],
+      "decoys": ["o", "e"]
+    },
+    {
+      "id": "en-p05-a013", "type": "anagram", "difficulty": 3, "letters": ["n", "s", "p", "o", "o", "t"], "words": ["opt", "post", "pots", "spot", "stop", "tops", "spoon"], "bonusWords": ["pot", "son", "top"]
+    },
+    {
+      "id": "en-p05-c014", "type": "crossword", "difficulty": 3, "rows": 12, "cols": 12,
+      "entries": [
+        {"id": "e1", "dir": "down", "r": 0, "c": 3, "answer": "tail", "clue": "Wagging end", "clueAt": [0, 2]},
+        {"id": "e2", "dir": "down", "r": 0, "c": 5, "answer": "sleep", "clue": "Rest at night", "clueAt": [0, 4]},
+        {"id": "e3", "dir": "across", "r": 1, "c": 8, "answer": "hand", "clue": "Five-fingered limb"},
+        {"id": "e4", "dir": "down", "r": 1, "c": 9, "answer": "anchor", "clue": "Ship's weight"},
+        {"id": "e5", "dir": "down", "r": 1, "c": 11, "answer": "donkey", "clue": "Braying animal"},
+        {"id": "e6", "dir": "across", "r": 2, "c": 2, "answer": "tiger", "clue": "Striped big cat"},
+        {"id": "e7", "dir": "down", "r": 3, "c": 7, "answer": "card", "clue": "Greeting note"},
+        {"id": "e8", "dir": "down", "r": 4, "c": 2, "answer": "mouth", "clue": "Opening for eating"},
+        {"id": "e9", "dir": "across", "r": 4, "c": 5, "answer": "peach", "clue": "Fuzzy fruit"},
+        {"id": "e10", "dir": "across", "r": 5, "c": 1, "answer": "roof", "clue": "Top of a house"},
+        {"id": "e11", "dir": "down", "r": 5, "c": 4, "answer": "floor", "clue": "Ground of a room"},
+        {"id": "e12", "dir": "across", "r": 6, "c": 4, "answer": "ladder", "clue": "Climbing aid"},
+        {"id": "e13", "dir": "down", "r": 6, "c": 6, "answer": "dress", "clue": "One-piece garment"},
+        {"id": "e14", "dir": "across", "r": 7, "c": 0, "answer": "cat", "clue": "Purring house pet", "clueAt": [6, 0]},
+        {"id": "e15", "dir": "down", "r": 7, "c": 0, "answer": "comet", "clue": "Icy sky traveler"},
+        {"id": "e16", "dir": "down", "r": 8, "c": 8, "answer": "rich", "clue": "Wealthy"},
+        {"id": "e17", "dir": "down", "r": 8, "c": 10, "answer": "seal", "clue": "Sea mammal"},
+        {"id": "e18", "dir": "across", "r": 9, "c": 6, "answer": "spider", "clue": "Eight-legged weaver"},
+        {"id": "e19", "dir": "across", "r": 11, "c": 8, "answer": "hill", "clue": "Small mountain"}
+      ],
+      "decoys": ["m", "e"]
+    },
+    {
+      "id": "en-p05-a014", "type": "anagram", "difficulty": 3, "letters": ["a", "h", "s", "e", "t", "r"], "words": ["earth", "haste", "hates", "heart", "rates", "stare", "tears"], "bonusWords": ["star", "arts", "ears", "east", "eats", "eras", "hate", "heat", "rate", "rats", "rest", "seat", "tars", "tear", "teas", "art", "ear", "eat"]
+    },
+    {
+      "id": "en-p05-c015", "type": "crossword", "difficulty": 3, "rows": 12, "cols": 12,
+      "entries": [
+        {"id": "e1", "dir": "down", "r": 0, "c": 8, "answer": "sit", "clue": "Take a seat", "clueAt": [0, 7]},
+        {"id": "e2", "dir": "down", "r": 0, "c": 10, "answer": "pie", "clue": "Baked dessert", "clueAt": [0, 9]},
+        {"id": "e3", "dir": "down", "r": 1, "c": 1, "answer": "pear", "clue": "Bell-shaped fruit"},
+        {"id": "e4", "dir": "down", "r": 1, "c": 6, "answer": "summer", "clue": "Hottest season"},
+        {"id": "e5", "dir": "down", "r": 2, "c": 3, "answer": "leaf", "clue": "Green tree part"},
+        {"id": "e6", "dir": "across", "r": 2, "c": 5, "answer": "turtle", "clue": "Shelled reptile"},
+        {"id": "e7", "dir": "across", "r": 3, "c": 0, "answer": "game", "clue": "Thing you play", "clueAt": [2, 0]},
+        {"id": "e8", "dir": "across", "r": 4, "c": 8, "answer": "wall", "clue": "Side of a room"},
+        {"id": "e9", "dir": "down", "r": 4, "c": 8, "answer": "web", "clue": "Spider's net"},
+        {"id": "e10", "dir": "across", "r": 5, "c": 3, "answer": "fire", "clue": "Hot flames"},
+        {"id": "e11", "dir": "down", "r": 5, "c": 4, "answer": "idea", "clue": "Bright thought"},
+        {"id": "e12", "dir": "down", "r": 6, "c": 2, "answer": "mirror", "clue": "Shows your reflection"},
+        {"id": "e13", "dir": "across", "r": 6, "c": 6, "answer": "rabbit", "clue": "Long-eared animal"},
+        {"id": "e14", "dir": "down", "r": 6, "c": 7, "answer": "autumn", "clue": "Season of falling leaves"},
+        {"id": "e15", "dir": "down", "r": 6, "c": 9, "answer": "bone", "clue": "Skeleton part"},
+        {"id": "e16", "dir": "down", "r": 6, "c": 11, "answer": "train", "clue": "Rail vehicle"},
+        {"id": "e17", "dir": "across", "r": 7, "c": 1, "answer": "rice", "clue": "Grain in many dishes"},
+        {"id": "e18", "dir": "across", "r": 8, "c": 4, "answer": "aunt", "clue": "Parent's sister"},
+        {"id": "e19", "dir": "across", "r": 10, "c": 0, "answer": "iron", "clue": "Strong metal", "clueAt": [9, 0]},
+        {"id": "e20", "dir": "across", "r": 11, "c": 4, "answer": "thunder", "clue": "Sound after lightning"}
+      ],
+      "decoys": ["s", "r"]
+    },
+    {
+      "id": "en-p05-a015", "type": "anagram", "difficulty": 3, "letters": ["e", "r", "s", "i", "p", "d"], "words": ["dies", "dire", "pier", "pies", "rides", "spire", "spider"], "bonusWords": ["ride", "ripe", "side", "pie", "red"]
+    },
+    {
+      "id": "en-p05-c016", "type": "crossword", "difficulty": 3, "rows": 12, "cols": 12,
+      "entries": [
+        {"id": "e1", "dir": "down", "r": 0, "c": 7, "answer": "hour", "clue": "Sixty minutes", "clueAt": [0, 6]},
+        {"id": "e2", "dir": "across", "r": 1, "c": 6, "answer": "job", "clue": "Work"},
+        {"id": "e3", "dir": "across", "r": 2, "c": 0, "answer": "deer", "clue": "Antlered animal", "clueAt": [1, 0]},
+        {"id": "e4", "dir": "down", "r": 2, "c": 0, "answer": "dream", "clue": "Sleep vision"},
+        {"id": "e5", "dir": "down", "r": 2, "c": 3, "answer": "rain", "clue": "Drops from clouds"},
+        {"id": "e6", "dir": "down", "r": 2, "c": 9, "answer": "oven", "clue": "Baking box"},
+        {"id": "e7", "dir": "down", "r": 2, "c": 11, "answer": "green", "clue": "Color of grass"},
+        {"id": "e8", "dir": "down", "r": 3, "c": 5, "answer": "lemon", "clue": "Sour yellow fruit"},
+        {"id": "e9", "dir": "across", "r": 3, "c": 7, "answer": "river", "clue": "Flowing water"},
+        {"id": "e10", "dir": "across", "r": 4, "c": 2, "answer": "line", "clue": "Straight mark"},
+        {"id": "e11", "dir": "across", "r": 5, "c": 5, "answer": "melon", "clue": "Big juicy fruit"},
+        {"id": "e12", "dir": "down", "r": 5, "c": 7, "answer": "leg", "clue": "Lower limb"},
+        {"id": "e13", "dir": "across", "r": 6, "c": 0, "answer": "map", "clue": "Guide to places", "clueAt": [7, 0]},
+        {"id": "e14", "dir": "down", "r": 6, "c": 2, "answer": "purple", "clue": "Color of plums"},
+        {"id": "e15", "dir": "across", "r": 7, "c": 5, "answer": "night", "clue": "Dark hours"},
+        {"id": "e16", "dir": "down", "r": 7, "c": 8, "answer": "head", "clue": "Top of the body"},
+        {"id": "e17", "dir": "across", "r": 9, "c": 2, "answer": "pig", "clue": "Oinking farm animal"},
+        {"id": "e18", "dir": "across", "r": 10, "c": 5, "answer": "needle", "clue": "Sewing tool"},
+        {"id": "e19", "dir": "across", "r": 11, "c": 0, "answer": "seed", "clue": "Plant starter", "clueAt": [10, 0]}
+      ],
+      "decoys": ["o", "m"]
+    },
+    {
+      "id": "en-p05-a016", "type": "anagram", "difficulty": 3, "letters": ["t", "l", "a", "p", "p", "e"], "words": ["ape", "late", "leap", "pale", "peal", "tale", "apple"], "bonusWords": ["eat", "pea", "tea", "apt", "ate", "lap", "pal", "pat", "tap"]
+    },
+    {
+      "id": "en-p05-c017", "type": "crossword", "difficulty": 3, "rows": 12, "cols": 12,
+      "entries": [
+        {"id": "e1", "dir": "across", "r": 0, "c": 3, "answer": "fire", "clue": "Hot flames"},
+        {"id": "e2", "dir": "down", "r": 0, "c": 3, "answer": "forest", "clue": "Many trees", "clueAt": [0, 2]},
+        {"id": "e3", "dir": "down", "r": 0, "c": 9, "answer": "yellow", "clue": "Color of a lemon", "clueAt": [0, 8]},
+        {"id": "e4", "dir": "down", "r": 0, "c": 11, "answer": "joy", "clue": "Great happiness", "clueAt": [0, 10]},
+        {"id": "e5", "dir": "down", "r": 1, "c": 7, "answer": "eagle", "clue": "Bird of prey"},
+        {"id": "e6", "dir": "across", "r": 2, "c": 1, "answer": "corn", "clue": "Yellow cob grain"},
+        {"id": "e7", "dir": "across", "r": 2, "c": 6, "answer": "valley", "clue": "Low land between hills"},
+        {"id": "e8", "dir": "down", "r": 3, "c": 5, "answer": "cash", "clue": "Paper money"},
+        {"id": "e9", "dir": "down", "r": 4, "c": 1, "answer": "monkey", "clue": "Banana lover"},
+        {"id": "e10", "dir": "across", "r": 4, "c": 3, "answer": "small", "clue": "Little"},
+        {"id": "e11", "dir": "across", "r": 5, "c": 0, "answer": "root", "clue": "Plant's anchor", "clueAt": [4, 0]},
+        {"id": "e12", "dir": "across", "r": 5, "c": 9, "answer": "win", "clue": "Come first"},
+        {"id": "e13", "dir": "down", "r": 5, "c": 11, "answer": "neck", "clue": "Head support"},
+        {"id": "e14", "dir": "across", "r": 7, "c": 1, "answer": "king", "clue": "Crowned ruler"},
+        {"id": "e15", "dir": "down", "r": 7, "c": 3, "answer": "north", "clue": "Up on a map"},
+        {"id": "e16", "dir": "across", "r": 7, "c": 6, "answer": "dish", "clue": "Plate"},
+        {"id": "e17", "dir": "down", "r": 7, "c": 9, "answer": "hen", "clue": "Female chicken"},
+        {"id": "e18", "dir": "across", "r": 9, "c": 6, "answer": "horn", "clue": "Car's beeper"},
+        {"id": "e19", "dir": "down", "r": 9, "c": 6, "answer": "hot", "clue": "Very warm"},
+        {"id": "e20", "dir": "across", "r": 11, "c": 2, "answer": "shirt", "clue": "Top with buttons"}
+      ],
+      "decoys": ["t", "a"]
+    },
+    {
+      "id": "en-p05-a017", "type": "anagram", "difficulty": 3, "letters": ["a", "t", "d", "b", "r", "e"], "words": ["dare", "date", "dear", "rate", "read", "tear", "bread"], "bonusWords": ["bear", "art", "bed", "ear", "eat", "rat", "red", "tea", "are", "ate", "bat", "bet", "era", "tab", "tar"]
+    },
+    {
+      "id": "en-p05-c018", "type": "crossword", "difficulty": 3, "rows": 12, "cols": 12,
+      "entries": [
+        {"id": "e1", "dir": "down", "r": 0, "c": 11, "answer": "song", "clue": "Tune with words", "clueAt": [0, 10]},
+        {"id": "e2", "dir": "across", "r": 2, "c": 0, "answer": "roof", "clue": "Top of a house", "clueAt": [1, 0]},
+        {"id": "e3", "dir": "down", "r": 2, "c": 3, "answer": "film", "clue": "Movie"},
+        {"id": "e4", "dir": "across", "r": 3, "c": 5, "answer": "big", "clue": "Large"},
+        {"id": "e5", "dir": "down", "r": 3, "c": 5, "answer": "bird", "clue": "Feathered flyer"},
+        {"id": "e6", "dir": "down", "r": 3, "c": 7, "answer": "gold", "clue": "Precious yellow metal"},
+        {"id": "e7", "dir": "across", "r": 3, "c": 9, "answer": "pig", "clue": "Oinking farm animal"},
+        {"id": "e8", "dir": "down", "r": 3, "c": 9, "answer": "play", "clue": "Stage show"},
+        {"id": "e9", "dir": "across", "r": 5, "c": 0, "answer": "hammer", "clue": "Nail driver", "clueAt": [4, 0]},
+        {"id": "e10", "dir": "down", "r": 5, "c": 2, "answer": "morning", "clue": "Start of the day"},
+        {"id": "e11", "dir": "down", "r": 5, "c": 11, "answer": "carrot", "clue": "Orange root vegetable"},
+        {"id": "e12", "dir": "across", "r": 6, "c": 7, "answer": "day", "clue": "Sunrise to sunset"},
+        {"id": "e13", "dir": "down", "r": 6, "c": 8, "answer": "art", "clue": "Painting, for one"},
+        {"id": "e14", "dir": "across", "r": 7, "c": 0, "answer": "word", "clue": "Unit of language", "clueAt": [6, 0]},
+        {"id": "e15", "dir": "down", "r": 8, "c": 4, "answer": "new", "clue": "Fresh"},
+        {"id": "e16", "dir": "across", "r": 8, "c": 6, "answer": "butter", "clue": "Spread on toast"},
+        {"id": "e17", "dir": "across", "r": 9, "c": 0, "answer": "spider", "clue": "Eight-legged weaver", "clueAt": [8, 0]},
+        {"id": "e18", "dir": "across", "r": 10, "c": 7, "answer": "start", "clue": "Beginning"},
+        {"id": "e19", "dir": "across", "r": 11, "c": 0, "answer": "egg", "clue": "Hen's product", "clueAt": [10, 0]}
+      ],
+      "decoys": ["i", "d"]
+    },
+    {
+      "id": "en-p05-a018", "type": "anagram", "difficulty": 3, "letters": ["c", "a", "a", "e", "p", "l"], "words": ["cape", "clap", "lace", "leap", "pace", "pale", "palace"], "bonusWords": ["peal", "pea", "ape", "cap", "lap", "pal"]
+    },
+    {
+      "id": "en-p05-c019", "type": "crossword", "difficulty": 3, "rows": 12, "cols": 13,
+      "entries": [
+        {"id": "e1", "dir": "down", "r": 0, "c": 3, "answer": "cereal", "clue": "Breakfast grains", "clueAt": [0, 2]},
+        {"id": "e2", "dir": "across", "r": 0, "c": 8, "answer": "chair", "clue": "Seat with a back"},
+        {"id": "e3", "dir": "down", "r": 0, "c": 8, "answer": "copper", "clue": "Reddish metal", "clueAt": [0, 7]},
+        {"id": "e4", "dir": "across", "r": 1, "c": 2, "answer": "meat", "clue": "Butcher's product"},
+        {"id": "e5", "dir": "across", "r": 2, "c": 8, "answer": "plane", "clue": "Flying vehicle"},
+        {"id": "e6", "dir": "down", "r": 2, "c": 11, "answer": "noon", "clue": "Midday"},
+        {"id": "e7", "dir": "across", "r": 3, "c": 0, "answer": "kite", "clue": "Flying toy on a string", "clueAt": [2, 0]},
+        {"id": "e8", "dir": "across", "r": 3, "c": 5, "answer": "soup", "clue": "Hot dish in a bowl"},
+        {"id": "e9", "dir": "down", "r": 3, "c": 6, "answer": "old", "clue": "Not new"},
+        {"id": "e10", "dir": "across", "r": 5, "c": 2, "answer": "cloud", "clue": "White sky puff"},
+        {"id": "e11", "dir": "down", "r": 5, "c": 2, "answer": "candle", "clue": "Wax light"},
+        {"id": "e12", "dir": "down", "r": 6, "c": 9, "answer": "cold", "clue": "Not hot"},
+        {"id": "e13", "dir": "down", "r": 6, "c": 12, "answer": "shark", "clue": "Toothy fish"},
+        {"id": "e14", "dir": "across", "r": 7, "c": 0, "answer": "run", "clue": "Move fast on foot", "clueAt": [6, 0]},
+        {"id": "e15", "dir": "down", "r": 7, "c": 0, "answer": "rat", "clue": "Large rodent"},
+        {"id": "e16", "dir": "across", "r": 7, "c": 4, "answer": "win", "clue": "Come first"},
+        {"id": "e17", "dir": "down", "r": 7, "c": 4, "answer": "walk", "clue": "Go on foot"},
+        {"id": "e18", "dir": "across", "r": 7, "c": 8, "answer": "tooth", "clue": "Biter in the mouth"},
+        {"id": "e19", "dir": "down", "r": 8, "c": 7, "answer": "tall", "clue": "High in height"},
+        {"id": "e20", "dir": "across", "r": 9, "c": 4, "answer": "lizard", "clue": "Small reptile"},
+        {"id": "e21", "dir": "across", "r": 10, "c": 1, "answer": "desk", "clue": "Writing table"},
+        {"id": "e22", "dir": "across", "r": 11, "c": 6, "answer": "class", "clue": "Group of students"}
+      ],
+      "decoys": ["c", "m"]
+    },
+    {
+      "id": "en-p05-a019", "type": "anagram", "difficulty": 3, "letters": ["d", "n", "a", "l", "c", "e"], "words": ["acne", "cane", "clan", "deal", "lace", "clean", "candle"], "bonusWords": ["land", "lane", "lead", "lean", "lend", "can", "den", "end", "lad", "led"]
+    },
+    {
+      "id": "en-p05-c020", "type": "crossword", "difficulty": 3, "rows": 12, "cols": 13,
+      "entries": [
+        {"id": "e1", "dir": "across", "r": 1, "c": 3, "answer": "dress", "clue": "One-piece garment"},
+        {"id": "e2", "dir": "down", "r": 1, "c": 6, "answer": "salad", "clue": "Leafy dish"},
+        {"id": "e3", "dir": "down", "r": 1, "c": 12, "answer": "baby", "clue": "Infant"},
+        {"id": "e4", "dir": "across", "r": 3, "c": 5, "answer": "class", "clue": "Group of students"},
+        {"id": "e5", "dir": "down", "r": 3, "c": 9, "answer": "spoon", "clue": "Soup utensil"},
+        {"id": "e6", "dir": "down", "r": 4, "c": 2, "answer": "wing", "clue": "Flying limb"},
+        {"id": "e7", "dir": "down", "r": 4, "c": 4, "answer": "oat", "clue": "Porridge grain"},
+        {"id": "e8", "dir": "across", "r": 4, "c": 9, "answer": "play", "clue": "Stage show"},
+        {"id": "e9", "dir": "across", "r": 5, "c": 1, "answer": "lizard", "clue": "Small reptile"},
+        {"id": "e10", "dir": "across", "r": 6, "c": 8, "answer": "south", "clue": "Down on a map"},
+        {"id": "e11", "dir": "down", "r": 6, "c": 12, "answer": "honey", "clue": "Bee-made syrup"},
+        {"id": "e12", "dir": "across", "r": 7, "c": 0, "answer": "bag", "clue": "Carrier for things", "clueAt": [6, 0]},
+        {"id": "e13", "dir": "down", "r": 7, "c": 6, "answer": "pilot", "clue": "Plane flier"},
+        {"id": "e14", "dir": "across", "r": 8, "c": 4, "answer": "juice", "clue": "Fruit drink"},
+        {"id": "e15", "dir": "down", "r": 8, "c": 4, "answer": "joy", "clue": "Great happiness"},
+        {"id": "e16", "dir": "down", "r": 8, "c": 10, "answer": "hour", "clue": "Sixty minutes"},
+        {"id": "e17", "dir": "down", "r": 9, "c": 2, "answer": "fig", "clue": "Soft seedy fruit"},
+        {"id": "e18", "dir": "across", "r": 9, "c": 9, "answer": "nose", "clue": "Organ of smell"},
+        {"id": "e19", "dir": "across", "r": 10, "c": 1, "answer": "lily", "clue": "White flower"},
+        {"id": "e20", "dir": "across", "r": 11, "c": 6, "answer": "tutor", "clue": "Private teacher"}
+      ],
+      "decoys": ["d", "m"]
+    },
+    {
+      "id": "en-p05-a020", "type": "anagram", "difficulty": 3, "letters": ["a", "l", "e", "e", "r", "c"], "words": ["are", "eel", "acre", "care", "lace", "race", "cereal"], "bonusWords": ["car", "ear", "era"]
+    }
+  ]
+}
