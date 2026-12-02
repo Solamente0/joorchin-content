@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "update": {
+    "minBuild": 1,
+    "latestBuild": 1,
+    "message": "نسخه جدید با مراحل تازه منتشر شد!",
+    "urls": {
+      "play": "market://details?id=ir.joorchin.game",
+      "bazaar": "bazaar://details?id=ir.joorchin.game",
+      "myket": "myket://details?id=ir.joorchin.game"
+    }
+  },
+  "economy": {},
+  "products": {},
+  "ads": {
+    "enabled": true
+  },
+  "flags": {
+    "purchases": true,
+    "dailyGift": true,
+    "ads": true
+  },
+  "packs": [
+    {
+      "id": "pack-04",
+      "title": "سرنخ‌چین ۴",
+      "url": "packs/pack-04.v1.json",
+      "sha256": "c15db76aafc4017733df1638f6f22c7d4797031bad2b27f389a7c982c38997da",
+      "minBuild": 1,
+      "order": 4,
+      "lang": "fa",
+      "version": 1
+    },
+    {
+      "id": "pack-05",
+      "title": "واژه‌گردون ۵",
+      "url": "packs/pack-05.v1.json",
+      "sha256": "9eb8c9e32ca0eb730fe2f98725d6f332d66584c80d2171c5b572b7d517de457b",
+      "minBuild": 1,
+      "order": 5,
+      "lang": "fa",
+      "version": 1
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "content": {
+    "mirrors": [
+      { "id": "jsdelivr-cdn", "base": "https://cdn.jsdelivr.net/gh/Solamente0/joorchin-content@main/", "timeoutMs": 6000 },
+      { "id": "jsdelivr-fastly", "base": "https://fastly.jsdelivr.net/gh/Solamente0/joorchin-content@main/", "timeoutMs": 6000 },
+      { "id": "jsdelivr-gcore", "base": "https://gcore.jsdelivr.net/gh/Solamente0/joorchin-content@main/", "timeoutMs": 6000 },
+      { "id": "github-raw", "base": "https://raw.githubusercontent.com/Solamente0/joorchin-content/main/", "timeoutMs": 8000 }
+    ]
+  },
+  "links": {
+    "privacy": { "default": "https://solamente0.github.io/joorchin-content/privacy" },
+    "support": { "default": "https://github.com/Solamente0/joorchin-content/issues" },
+    "store": {
+      "play": "market://details?id=ir.joorchin.game",
+      "bazaar": "bazaar://details?id=ir.joorchin.game",
+      "myket": "myket://details?id=ir.joorchin.game"
+    },
+    "rate": {
+      "play": "market://details?id=ir.joorchin.game",
+      "bazaar": "bazaar://details?id=ir.joorchin.game",
+      "myket": "myket://comment?id=ir.joorchin.game"
+    }
+  }
+}
