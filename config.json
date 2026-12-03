@@ -20,5 +20,16 @@
     "dailyGift": true,
     "ads": true
   },
-  "packs": []
+  "packs": [
+    {
+      "id": "pack-08",
+      "title": "گنج واژگان",
+      "url": "packs/pack-08.v1.json",
+      "sha256": "254d192adc31fdf66b33e7202c2fd3a48f0e412fc17d9099515ca1d7dab34448",
+      "minBuild": 1,
+      "order": 8,
+      "lang": "fa",
+      "version": 1
+    }
+  ]
 }
