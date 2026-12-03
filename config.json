@@ -22,16 +22,6 @@
   },
   "packs": [
     {
-      "id": "pack-04",
-      "title": "سرنخ‌چین ۴",
-      "url": "packs/pack-04.v1.json",
-      "sha256": "c15db76aafc4017733df1638f6f22c7d4797031bad2b27f389a7c982c38997da",
-      "minBuild": 1,
-      "order": 4,
-      "lang": "fa",
-      "version": 1
-    },
-    {
       "id": "ar-pack-05",
       "title": "كلمات أطول",
       "url": "packs/ar-pack-05.v1.json",
@@ -52,16 +42,6 @@
       "version": 1
     },
     {
-      "id": "pack-05",
-      "title": "واژه‌گردون ۵",
-      "url": "packs/pack-05.v1.json",
-      "sha256": "9eb8c9e32ca0eb730fe2f98725d6f332d66584c80d2171c5b572b7d517de457b",
-      "minBuild": 1,
-      "order": 5,
-      "lang": "fa",
-      "version": 1
-    },
-    {
       "id": "en-pack-06",
       "title": "Grand Grids",
       "url": "packs/en-pack-06.v1.json",
@@ -72,16 +52,6 @@
       "version": 1
     },
     {
-      "id": "pack-06",
-      "title": "گام ششم",
-      "url": "packs/pack-06.v1.json",
-      "sha256": "16f6e5963479137e140ad99ddef49d512de2cb35a68af004ede4a68a2f016beb",
-      "minBuild": 1,
-      "order": 6,
-      "lang": "fa",
-      "version": 1
-    },
-    {
       "id": "en-pack-07",
       "title": "Word Masters",
       "url": "packs/en-pack-07.v1.json",
@@ -89,16 +59,6 @@
       "minBuild": 1,
       "order": 7,
       "lang": "en",
-      "version": 1
-    },
-    {
-      "id": "pack-07",
-      "title": "گام هفتم",
-      "url": "packs/pack-07.v1.json",
-      "sha256": "af798df1e4598fd1e909b1951fbd1fff024ebebdb04bff5f18a9d4171df1d31d",
-      "minBuild": 1,
-      "order": 7,
-      "lang": "fa",
       "version": 1
     }
   ]
